@@ -31,6 +31,7 @@ from typing import Dict
 import customtkinter as ctk
 
 from config.config import Settings
+from gui.alphabet_chart import open_alphabet_chart
 from gui.common import BasePage, InfoCard, apply_treeview_style, title_label
 from gui.dataset_view import DatasetView
 from gui.history_view import HistoryView
@@ -176,6 +177,8 @@ class MainWindow(ctk.CTk):
                       command=self.start_camera).pack(fill="x", padx=12, pady=3)
         ctk.CTkButton(bar, text="■  " + tr("Stop Camera"), fg_color="#c62828", hover_color="#8e0000",
                       command=self.stop_camera).pack(fill="x", padx=12, pady=3)
+        ctk.CTkButton(bar, text="📖  " + tr("Alphabet chart"), fg_color="#6a1b9a", hover_color="#4a148c",
+                      command=lambda: open_alphabet_chart(self)).pack(fill="x", padx=12, pady=(12, 3))
         ctk.CTkButton(bar, text=tr("Exit"), fg_color="gray40", hover_color="gray30",
                       command=self.on_close).pack(side="bottom", fill="x", padx=12, pady=16)
 

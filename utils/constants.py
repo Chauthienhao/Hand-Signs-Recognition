@@ -218,6 +218,7 @@ VI: Dict[str, str] = {
     "Spelling uses the trained ML model. Train letters first (Dataset → Add VSL alphabet).":
         "Đánh vần dùng mô hình ML đã train. Hãy thêm và train các chữ cái trước (Dữ liệu → Thêm bảng chữ cái NNKH).",
     "Shortcuts": "Phím tắt",
+    "Alphabet chart": "Bảng ký hiệu",
 }
 
 
